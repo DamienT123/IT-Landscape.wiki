@@ -16,9 +16,16 @@
 
 ![Screenshot 2025-04-08 120704](https://github.com/user-attachments/assets/a8c36d74-4cef-4f28-8cf2-cc0217459cab)
 
-* Eenmaal gedownload, zal de 'Docker Desktop Installer.exe' zichtbaar zijn in in de locatie die u vooraf hebt gekozen.
+* Eenmaal gedownload, zal de 'Docker Desktop Installer.exe' zichtbaar zijn in de locatie die u vooraf hebt gekozen.
 
 ![Screenshot 2025-04-08 120936](https://github.com/user-attachments/assets/7ae52e4e-a9a8-4316-a539-7e4e581103eb)
 
 * Dubbelklik hierop, en geef toestemming om de applicatie en het installatie proces van Docker Desktop te starten.
 
+* Het programma kan geïnstalleerd worden met de standaard instellingen, dus druk op OK en Docker desktop zal geïnstallerd worden.
+
+* Je zal een bericht zien dat de Installatie gelukt is, en kan op CLOSE klikken. 
+
+![Screenshot 2025-04-08 122158](https://github.com/user-attachments/assets/a4d6db99-52ed-495e-9517-5e7111a94a14)
+
+### Gefeliciteerd, je hebt succesvol Docker Desktop geïnstalleerd.
