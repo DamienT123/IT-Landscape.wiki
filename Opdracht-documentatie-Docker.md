@@ -28,4 +28,4 @@
 
 ![Screenshot 2025-04-08 122158](https://github.com/user-attachments/assets/a4d6db99-52ed-495e-9517-5e7111a94a14)
 
-# Gefeliciteerd, je hebt succesvol Docker Desktop geïnstalleerd.
+Gefeliciteerd, je hebt succesvol Docker Desktop geïnstalleerd.
