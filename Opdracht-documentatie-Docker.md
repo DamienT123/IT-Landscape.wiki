@@ -3,12 +3,12 @@
 Wat is Docker?
 Docker is software die gemaakt is voor systeembeheerders en ontwikkelaars. Het kan vooral nuttig zijn voor toepassingen zoals serverdiensten en voor commandline-tools. In theorie krijg je ook grafische applicaties aan de praat met Docker, maar het is niet de eerste keuze voor desktopsoftware.
 
-Docker gebruikt containertechnologie: dat wordt vaak op één hoop gegooid met [virtualisatie](https://www.ct.nl/reviews/virtuele-machine-voor-windows/), maar verschilt daar fundamenteel in. Een container is geen virtuele ma­chine, maar een normaal proces dat wordt wijsgemaakt dat het zich in een optimale nepwereld bevindt.
+Docker gebruikt containertechnologie: dat wordt vaak op één hoop gegooid met virtualisatie, maar verschilt daar fundamenteel in. Een container is geen virtuele ma­chine, maar een normaal proces dat wordt wijsgemaakt dat het zich in een optimale nepwereld bevindt.
 
 Binnen Docker kun je dus geen compleet besturingssysteem installeren, zoals in een virtuele machine. In een Docker-container kan bijvoorbeeld serversoftware draaien zoals de Nginx webserver, Pi-hole adblocker of MariaDB database.
 
 Hoe gebruik je Docker?
-Het makkelijkst gebruik je containers met [Linux](https://www.ct.nl/dossiers/linux/) als basis, op een computer (host) die ook op Linux draait. Met Windows 10 of hoger is het ook mogelijk Linux-containers op Windows te draaien (dankzij [Windows Subsystem for Linux](https://www.ct.nl/nieuws/windows-subsysteem-linux-installeren-en-configureren/) versie 2, WSL2). Windows-containers op Windows-servers zijn een verhaal op zich.
+Het makkelijkst gebruik je containers met Linux als basis, op een computer (host) die ook op Linux draait. Met Windows 10 of hoger is het ook mogelijk Linux-containers op Windows te draaien (dankzij Windows Subsystem for Linuxversie 2, WSL2). Windows-containers op Windows-servers zijn een verhaal op zich.
 
 Geschiedenis
 
