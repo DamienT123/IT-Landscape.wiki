@@ -1,22 +1,28 @@
 ## **1) Inleiding**
 
-Wat is Docker?
-Docker is software die gemaakt is voor systeembeheerders en ontwikkelaars. Het kan vooral nuttig zijn voor toepassingen zoals serverdiensten en voor commandline-tools. In theorie krijg je ook grafische applicaties aan de praat met Docker, maar het is niet de eerste keuze voor desktopsoftware.
+## Wat is Docker?
 
-Docker gebruikt containertechnologie: dat wordt vaak op één hoop gegooid met virtualisatie, maar verschilt daar fundamenteel in. Een container is geen virtuele ma­chine, maar een normaal proces dat wordt wijsgemaakt dat het zich in een optimale nepwereld bevindt.
+Docker is software die gemaakt is voor systeembeheerders en ontwikkelaars. Het is vooral nuttig voor toepassingen zoals serverdiensten en commandline-tools. In theorie kun je ook grafische applicaties draaien met Docker, maar het is niet de eerste keuze voor desktopsoftware.
 
-Binnen Docker kun je dus geen compleet besturingssysteem installeren, zoals in een virtuele machine. In een Docker-container kan bijvoorbeeld serversoftware draaien zoals de Nginx webserver, Pi-hole adblocker of MariaDB database.
+Docker gebruikt **containertechnologie**. Dat wordt vaak verward met virtualisatie, maar het is fundamenteel anders. Een container is geen virtuele machine, maar een normaal proces dat ‘denkt’ dat het zich in een eigen geïsoleerde omgeving bevindt.
 
-Hoe gebruik je Docker?
-Het makkelijkst gebruik je containers met Linux als basis, op een computer (host) die ook op Linux draait. Met Windows 10 of hoger is het ook mogelijk Linux-containers op Windows te draaien (dankzij Windows Subsystem for Linuxversie 2, WSL2). Windows-containers op Windows-servers zijn een verhaal op zich.
+Je installeert binnen Docker dus geen compleet besturingssysteem, zoals bij een virtuele machine. In een Docker-container kun je bijvoorbeeld serversoftware draaien zoals:
 
-Geschiedenis
+- **Nginx** (webserver)
+- **Pi-hole** (advertentieblokkering)
+- **MariaDB** (database)
 
-Docker werd in 2010 opgericht onder de naam dotCloud door Kamel Founadi, Solomon Hykes en Sebastien Pahl. Het begon als een project binnen het bedrijf dotCloud, gestart door Hykes in Frankrijk. In 2013 werd het bedrijf hernoemd naar Docker Inc.
+## Hoe gebruik je Docker?
 
-Docker werd voor het eerst gepresenteerd aan het publiek op PyCon 2013 en in maart van dat jaar open-source gemaakt. Oorspronkelijk gebruikte Docker LXC, maar vanaf versie 0.9 (in 2014) schakelde het over naar een eigen systeem, libcontainer, geschreven in de programmeertaal Go.
+Het eenvoudigst gebruik je Docker-containers met **Linux** als basis, op een host-computer die ook op Linux draait. Met **Windows 10 of hoger** kun je ook Linux-containers op Windows draaien dankzij **Windows Subsystem for Linux versie 2 (WSL2)**. Windows-containers op Windows Servers vormen een aparte categorie.
 
-In 2017 startte Docker het Moby-project voor open onderzoek en ontwikkeling.
+## Geschiedenis
+
+Docker werd in **2010** opgericht onder de naam **dotCloud** door **Kamel Founadi**, **Solomon Hykes** en **Sebastien Pahl**. Het begon als een intern project bij dotCloud, gestart door Hykes in Frankrijk. In **2013** werd het bedrijf hernoemd naar **Docker Inc.**
+
+Docker werd voor het eerst gepresenteerd aan het publiek tijdens **PyCon 2013** en werd in maart van dat jaar open-source. Oorspronkelijk gebruikte Docker **LXC** als runtime, maar vanaf versie **0.9** (in 2014) schakelde het over naar een eigen component, **libcontainer**, geschreven in de programmeertaal **Go**.
+
+In **2017** startte Docker het **Moby-project** voor open onderzoek en ontwikkeling.
 
 (sources: https://en.wikipedia.org/wiki/Docker_(software)#:~:text=Hykes%20started%20the%20Docker%20project,as%20its%20default%20execution%20environment.
 https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/)
