@@ -1,4 +1,4 @@
-## **1) Inleiding**
+## **Inleiding**
 
 ## Wat is Docker?
 
@@ -28,7 +28,7 @@ In **2017** startte Docker het **Moby-project** voor open onderzoek en ontwikkel
 https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/)
 
 
-## **2) Installatie docker desktop**
+## **Installatie docker desktop**
 
 * Ga naar de volgende link om docker Desktop de downloaden: https://www.docker.com/products/docker-desktop/
 
