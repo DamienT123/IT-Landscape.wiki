@@ -8,14 +8,13 @@ Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.
 
 De achterliggende programmeertalen van Drupal zijn:
 
-PHP
+- PHP
 
-HTML/CSS
+- HTML/CSS
 
+- JavaScript:
 
-JavaScript:
-
-Twig (template engine):
+- Twig (template engine):
 
 
 
@@ -38,9 +37,15 @@ source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 - Universiteiten zoals **Harvard** en **Oxford**
 - Grote NGO’s zoals **UNICEF**
 
+#Installatie proces van Drupal in docker
+
+- open een terminal in je code editor naar keuze. In dit geval is dit Visual Studio Code
+
+![Screenshot 2025-05-25 210214](https://github.com/user-attachments/assets/047f80d5-b855-45db-b7d0-f8b25c6b018a)
+
 
 ![Screenshot 2025-05-25 210129](https://github.com/user-attachments/assets/251a2ba1-d774-4421-b0de-fdb24b77e31d)
-![Screenshot 2025-05-25 210214](https://github.com/user-attachments/assets/047f80d5-b855-45db-b7d0-f8b25c6b018a)
+
 ![Screenshot 2025-05-25 210302](https://github.com/user-attachments/assets/b37a9e0e-5a28-44b8-b0c6-2175f9a8464a)
 ![Screenshot 2025-05-25 210508](https://github.com/user-attachments/assets/8dc5d270-5af4-4c5d-bba6-210b39fa41f7)
 ![Screenshot 2025-05-25 210723](https://github.com/user-attachments/assets/d6d008a0-4a9d-44b5-9025-5a11b35497f0)
