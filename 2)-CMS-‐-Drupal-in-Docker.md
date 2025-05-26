@@ -6,6 +6,18 @@ Maar toen ik begon met het opzetten van WordPress via Docker, bleek dit ingewikk
 
 Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.  
 
+De achterliggende programmeertalen van Drupal zijn:
+
+PHP
+
+HTML/CSS
+
+
+JavaScript:
+
+Twig (template engine):
+
+
 
 
 ## Belangrijkste concepten van Drupal
