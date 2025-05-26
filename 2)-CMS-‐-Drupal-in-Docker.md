@@ -88,9 +88,8 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 
 ![Screenshot 2025-05-25 220506](https://github.com/user-attachments/assets/80dbc845-168d-4ca0-b63f-2e43e161ded1)
 ![Screenshot 2025-05-25 220522](https://github.com/user-attachments/assets/b190e0a8-0da3-4e97-88e1-5db847a1fd34)
-![Screenshot 2025-05-25 220530](h
-![Screenshot 2025-05-25 220848](https://github.com/user-attachments/assets/3e28cd0a-b7a1-44d0-bd0b-b405aad0d3a6)
-ttps://github.com/user-attachments/assets/5944aa1d-fea9-4f93-be00-5335e60cfcaf)
+
+
 ![Screenshot 2025-05-25 220547](https://github.com/user-attachments/assets/7a9169cd-6163-4964-99e5-cde8c8a38e2e)
 ![Screenshot 2025-05-25 220609](https://github
 ![Screenshot 2025-05-25 221041](https://github.com/user-attachments/assets/8b0578a6-5ef1-4b18-bc38-cc9d2cf3f7ac)
