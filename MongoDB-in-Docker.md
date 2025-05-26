@@ -27,3 +27,16 @@ MongoDB is een **NoSQL-database**, wat betekend dat het geen traditionele tabell
 MongoDB is snel, flexibel en goed schaalbaar. Het werkt ideaal voor moderne toepassingen waar data niet altijd netjes in hokjes past.
 
 _Source: [mongodb.com](https://www.mongodb.com/company/what-is-mongodb)_
+
+## Installatiegids MongoDB in Docker
+
+- Open een command prompt venster en voer het commando "docker pull mongo" uit. Zo download je de laatste MongoDB container van Docker om snel een MongoDB omgeving te draaien zonder iets te installeren.
+![Screenshot 2025-05-26 213042](https://github.com/user-attachments/assets/29e998b2-a663-4942-9f2d-f6f58aa5ce2d)
+
+- Gebruik dit commando om een MongoDB-container te starten:
+
+`docker run -d --name mongo-demo -e MONGO_INITDB_ROOT_USERNAME=mongoadmin -e MONGO_INITDB_ROOT_PASSWORD=mongo -p 27017:27017 mongo`
+
+
+![Screenshot 2025-05-26 212527](https://github.com/user-attachments/assets/62d20fc2-eca8-4078-abbf-b46b479a3927)
+
