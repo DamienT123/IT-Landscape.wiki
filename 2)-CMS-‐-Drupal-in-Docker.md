@@ -60,6 +60,7 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 ![Screenshot 2025-05-25 210723](https://github.com/user-attachments/assets/d6d008a0-4a9d-44b5-9025-5a11b35497f0)
 
 - **`docker run -d --name mysqldemo -e MYSQL_ROOT_PASSWORD=drupal mysql:latest`**  
+
   Start een MySQL-container met de naam mysqldemo en zet het root-wachtwoord op `drupal`.
 
 ![Screenshot 2025-05-25 210927](https://github.com/user-attachments/assets/95b18dd5-14b9-4108-98c8-65392a6bde8d)
@@ -69,28 +70,35 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 ![Screenshot 2025-05-25 211040](https://github.com/user-attachments/assets/d0b489b4-0b59-4461-921c-cdce62c37aeb)
 
 - **`docker run -d --name phpmyadmin-demo --link mysqldbdemo:db -p 8081:80 phpmyadmin/phpmyadmin`**  
+
   Start een phpMyAdmin-container om je MySQL-database (`mysqldbdemo`) via een webinterface te beheren. De interface is bereikbaar via poort 8081 op je computer.
 
 ![Screenshot 2025-05-25 211411](https://github.com/user-attachments/assets/6ff5fe7d-8eb0-456e-903f-dfad98b3ec14)
 
 - In Docker Desktop zie je nu de 3 nodige containers draaien.  
+
 ![Screenshot 2025-05-25 212748](https://github.com/user-attachments/assets/79983ab4-29f2-4952-ada3-fba09f59842e)
 
 - Ga naar **localhost:8080** en je zal zien dat je lokale Drupal-website verbonden is.  
+
 ![Screenshot 2025-05-25 212943](https://github.com/user-attachments/assets/8b037c1b-56d5-4609-82a9-5df120c5fefb)
 
 - Ga naar **localhost:8081** om de phpMyAdmin-pagina te bekijken. Hier gaan we een database maken. Log in met de ingestelde gebruikersnaam `admin` en het wachtwoord `drupal`.  
+
 ![Screenshot 2025-05-25 214459](https://github.com/user-attachments/assets/2809dfc2-aca5-40a6-8c5c-6bbea47a806d)
 
 - In de rechterbovenhoek klik je op **New** om een database aan te maken. Vul de gevraagde gegevens in en klik op **Create**.  
+
 ![Screenshot 2025-05-25 220506](https://github.com/user-attachments/assets/80dbc845-168d-4ca0-b63f-2e43e161ded1)  
 ![Screenshot 2025-05-25 220522](https://github.com/user-attachments/assets/b190e0a8-0da3-4e97-88e1-5db847a1fd34)  
 ![Screenshot 2025-05-25 220547](https://github.com/user-attachments/assets/7a9169cd-6163-4964-99e5-cde8c8a38e2e)
 
 - Ga terug naar **localhost:8080** en voer de nodige informatie in, waaronder je zojuist aangemaakte database, om Drupal te installeren.  
+
 ![Screenshot 2025-05-25 220721](https://github.com/user-attachments/assets/cef53228-e09e-484d-a459-9660926f6eac)
 
 - Voer je login gegevens in om in te loggen op je Drupal-site.  
+
 ![Screenshot 2025-05-25 221653](https://github.com/user-attachments/assets/2c26c93a-9c49-4d4f-8677-08f088773428)
 
 **Gefeliciteerd! Je hebt succesvol Drupal lokaal via Docker opgezet.**
