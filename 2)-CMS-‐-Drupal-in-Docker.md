@@ -33,7 +33,7 @@ source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 
 ## Voorbeelden van websites die Drupal gebruiken
 
-- De website van de **VRT** (Vlaamse Radio- en Televisieomroep)
+- De website van de **VRT**
 - De officiële website van de **EU**
 - Universiteiten zoals **Harvard** en **Oxford**
 - Grote NGO’s zoals **UNICEF**
