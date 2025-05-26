@@ -1,4 +1,4 @@
-# MongoDB
+# Inleiding MongoDB
 
 ## Wat is MongoDB?
 
@@ -28,7 +28,7 @@ MongoDB is snel, flexibel en goed schaalbaar. Het werkt ideaal voor moderne toep
 
 _Source: [mongodb.com](https://www.mongodb.com/company/what-is-mongodb)_
 
-## Installatiegids MongoDB in Docker
+# Installatiegids MongoDB in Docker
 
 - Open een command prompt venster en voer het commando `docker pull mongo` uit. Zo download je de laatste MongoDB container van Docker om snel een MongoDB omgeving te draaien zonder iets te installeren.
 ![Screenshot 2025-05-26 213042](https://github.com/user-attachments/assets/29e998b2-a663-4942-9f2d-f6f58aa5ce2d)
@@ -53,7 +53,7 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 
 ![Screenshot 2025-05-26 213118](https://github.com/user-attachments/assets/4c7f9d21-65aa-43e5-a8bc-cc9191fe5bf3)
 
-## MongoDB beheren in visual studio code
+# MongoDB beheren in visual studio code
 
 - Zoek de MongoDb extensie in visual studio code
 
