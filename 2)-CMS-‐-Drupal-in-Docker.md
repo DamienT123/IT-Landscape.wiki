@@ -37,18 +37,29 @@ source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 - Universiteiten zoals **Harvard** en **Oxford**
 - Grote NGO’s zoals **UNICEF**
 
-#Installatie proces van Drupal in docker
+#Installatiegids van Drupal in docker
 
-- open een terminal in je code editor naar keuze. In dit geval is dit Visual Studio Code
+- Open een terminal in je code editor naar keuze. In dit geval is dit Visual Studio Code
 
 ![Screenshot 2025-05-25 210214](https://github.com/user-attachments/assets/047f80d5-b855-45db-b7d0-f8b25c6b018a)
 
+- Gebruik het commando "docker pull drupal", dit downloadt de officiële Drupal-image van Docker Hub.
 
 ![Screenshot 2025-05-25 210129](https://github.com/user-attachments/assets/251a2ba1-d774-4421-b0de-fdb24b77e31d)
 
+- Voeg hierna het commando "docker pull mysql" in,  dit downloadt de officiële MySQL-image zodat je een databasecontainer kunt opstarten voor Drupal.
+
 ![Screenshot 2025-05-25 210302](https://github.com/user-attachments/assets/b37a9e0e-5a28-44b8-b0c6-2175f9a8464a)
+
+- Vololgens voer je het commando "docker pull phpmyadmin" in om de officiële phpMyAdmin-image binnen te halen om je MySQL-database via een webinterface te beheren.
+
 ![Screenshot 2025-05-25 210508](https://github.com/user-attachments/assets/8dc5d270-5af4-4c5d-bba6-210b39fa41f7)
+
+Op je Docker desktop GUI zie je de 3 nodige images om je drupal website te kunnen beheren.
+
 ![Screenshot 2025-05-25 210723](https://github.com/user-attachments/assets/d6d008a0-4a9d-44b5-9025-5a11b35497f0)
+
+
 ![Screenshot 2025-05-25 210927](https://github.com/user-attachments/assets/95b18dd5-14b9-4108-98c8-65392a6bde8d)
 ![Screenshot 2025-05-25 211040](https://github.com/user-attachments/assets/d0b489b4-0b59-4461-921c-cdce62c37aeb)
 ![Screenshot 2025-05-25 211411](https://github.com/user-attachments/assets/6ff5fe7d-8eb0-456e-903f-dfad98b3ec14)
