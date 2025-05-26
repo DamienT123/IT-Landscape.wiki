@@ -95,13 +95,25 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 
 **Gefeliciteerd! Je hebt succesvol Drupal lokaal via Docker opgezet.**
 
-![Screenshot 2025-05-25 221041](https://github.com/user-attachments/assets/8b0578a6-5ef1-4b18-bc38-cc9d2cf3f7ac)
-![Screenshot 2025-05-25 224335](https://github.com/user-attachments/assets/06cb6357-f6c2-4f62-984b-8a170e18292b)
-![Screenshot 2025-05-25 224442](https://github.com/user-attachments/assets/e93c7b12-adf4-4853-8cd1-d4b513ee57a8)
-![Screenshot 2025-05-25 224451](https://github.com/user-attachments/assets/a167b578-6252-4461-8e59-64d2f577709c)
-![Uploading Screenshot 2025-05-25 224525.png…]()
-![Screenshot 2025-05-25 225357](https://github.com/user-attachments/assets/fde017e8-5172-4ce2-ab19-a44e3e980045)
-![Screenshot 2025-05-25 225428](https://github.com/user-attachments/assets/0ea6826c-9bc6-421b-82ef-a9c97248314a)
-![Screenshot 2025-05-25 225439](https://github.com/user-attachments/assets/6d83ca3b-28af-48f9-90d5-01ac65652272)
-![Screenshot 2025-05-25 225714](https://github.com/user-attachments/assets/695ef616-d978-430f-962b-408b9cd10b10)
 
+![Screenshot 2025-05-25 224335](https://github.com/user-attachments/assets/06cb6357-f6c2-4f62-984b-8a170e18292b)
+
+# Het maken van je eigen CV-pagina
+
+- In het Drupal dashboard, klik op **Content**.  
+
+![Screenshot 2025-05-25 224442](https://github.com/user-attachments/assets/e93c7b12-adf4-4853-8cd1-d4b513ee57a8)
+
+- Klik op **Create a basic page** en voer de titel van je pagina in.  
+
+![Screenshot 2025-05-25 224451](https://github.com/user-attachments/assets/a167b578-6252-4461-8e59-64d2f577709c)
+
+- In de **Body** kun je HTML-code toevoegen om de structuur van je pagina vorm te geven.  
+
+![Screenshot 2025-05-25 225357](https://github.com/user-attachments/assets/fde017e8-5172-4ce2-ab19-a44e3e980045)
+
+## Mijn voorbeeld:
+
+![Screenshot 2025-05-25 225428](https://github.com/user-attachments/assets/0ea6826c-9bc6-421b-82ef-a9c97248314a)  
+![Screenshot 2025-05-25 225439](https://github.com/user-attachments/assets/6d83ca3b-28af-48f9-90d5-01ac65652272)  
+![Screenshot 2025-05-25 225714](https://github.com/user-attachments/assets/695ef616-d978-430f-962b-408b9cd10b10)
