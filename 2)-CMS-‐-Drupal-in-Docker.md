@@ -73,15 +73,12 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 
 ![Screenshot 2025-05-25 211411](https://github.com/user-attachments/assets/6ff5fe7d-8eb0-456e-903f-dfad98b3ec14)
 
-![Screenshot 2025-05-25 212724](https://github.com/user-attachments/assets/2e049abd-3833-433a-8a53-9ec90fe99fd7)
-![Screenshot 2025-05-25 212728](https://github.com/user-attachments/assets/440c5274-4bb8-4f28-84f3-8d130e40d475)
+- In Docker Desktop je je nu de 3 nodige containers werken.
 ![Screenshot 2025-05-25 212748](https://github.com/user-attachments/assets/79983ab4-29f2-4952-ada3-fba09f59842e)
+-Ga naar **localhost:8080** en je zal zien dat je locale drupal website is geconnecteerd.
 ![Screenshot 2025-05-25 212943](https://github.com/user-attachments/assets/8b037c1b-56d5-4609-82a9-5df120c5fefb)
-![Screenshot 2025-05-25 213015](https://github.com/user-attachments/assets/fdfb1fac-7769-4528-8da7-6c8f1f75b1ab)
-![Screenshot 2025-05-25 213140](https://github.com/user-attachments/assets/01526ef8-0e5b-48c0-aaa0-81269cec9b22)
-![Screenshot 2025-05-25 214130](https://github.com/user-attachments/assets/9166bfb3-6b80-4c1a-8e1f-e9184e7ca99a)
-![Screenshot 2025-05-25 214130](https://github.com/user-attachments/assets/2bb4ff37-8c49-4e5e-8aa4-06d000ae1710)
-![Screenshot 20
+
+
 ![Screenshot 2025-05-25 214459](https://github.com/user-attachments/assets/2809dfc2-aca5-40a6-8c5c-6bbea47a806d)
 25-05-25 214257](https://github.com/user-attachments/assets/0377a66a-4df8-4b70-a859-6e3a8b0eac70)
 ![Screenshot 2025-05-25 220506](https://github.com/user-attachments/assets/80dbc845-168d-4ca0-b63f-2e43e161ded1)
