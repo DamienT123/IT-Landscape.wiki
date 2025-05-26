@@ -51,7 +51,7 @@ source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 
 ![Screenshot 2025-05-25 210302](https://github.com/user-attachments/assets/b37a9e0e-5a28-44b8-b0c6-2175f9a8464a)
 
-- Vololgens voer je het commando "docker pull phpmyadmin" in om de officiële phpMyAdmin-image binnen te halen om je MySQL-database via een webinterface te beheren.
+- Vervolgens voer je het commando "docker pull phpmyadmin" in om de officiële phpMyAdmin-image binnen te halen om je MySQL-database via een webinterface te beheren.
 
 ![Screenshot 2025-05-25 210508](https://github.com/user-attachments/assets/8dc5d270-5af4-4c5d-bba6-210b39fa41f7)
 
@@ -59,9 +59,18 @@ Op je Docker desktop GUI zie je de 3 nodige images om je drupal website te kunne
 
 ![Screenshot 2025-05-25 210723](https://github.com/user-attachments/assets/d6d008a0-4a9d-44b5-9025-5a11b35497f0)
 
+- **`docker run -d --name mysqldemo -e MYSQL_ROOT_PASSWORD=drupal mysql:latest`**  
+  Start een MySQL-container met de naam mysqldemo en zet het root-wachtwoord op `drupal`.
 
 ![Screenshot 2025-05-25 210927](https://github.com/user-attachments/assets/95b18dd5-14b9-4108-98c8-65392a6bde8d)
+
+- Je kan deze container nu bekijken in Docker Desktop
+
 ![Screenshot 2025-05-25 211040](https://github.com/user-attachments/assets/d0b489b4-0b59-4461-921c-cdce62c37aeb)
+
+- **`docker run -d --name phpmyadmin-demo --link mysqldbdemo:db -p 8081:80 phpmyadmin/phpmyadmin`**  
+  Start een phpMyAdmin-container om je MySQL-database (`mysqldbdemo`) via een webinterface te beheren. De interface is bereikbaar via poort 8081 op je computer.
+
 ![Screenshot 2025-05-25 211411](https://github.com/user-attachments/assets/6ff5fe7d-8eb0-456e-903f-dfad98b3ec14)
 ![Screenshot 2025-05-25 212308](https://github.com/user-attachments/assets/bf4d4ba8-89a9-4a87-bd65-5447fc9ed08f)
 ![Screenshot 2025-05-25 212459](https://github.com/user-attachments/assets/1dc4eb37-3fd7-490a-888e-d5ee9883d831)
