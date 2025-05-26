@@ -37,7 +37,7 @@ source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 - Universiteiten zoals **Harvard** en **Oxford**
 - Grote NGO’s zoals **UNICEF**
 
-#Installatiegids van Drupal in docker
+# Installatiegids van Drupal in docker
 
 - Open een terminal in je code editor naar keuze. In dit geval is dit Visual Studio Code
 
