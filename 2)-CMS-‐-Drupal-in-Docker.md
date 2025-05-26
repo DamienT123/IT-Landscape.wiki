@@ -21,10 +21,11 @@ De achterliggende programmeertalen van Drupal zijn:
 
 ## Belangrijkste concepten van Drupal
 
-- **Content Types**: Verschillende soorten inhoud zoals "Artikel" of "Basispagina", elk met hun eigen velden.
-- **Blocks & Regions**: De layout wordt opgebouwd met blokken die je in vaste zones (regions) plaatst.
-- **Nodes**: Elke inhoud (pagina, artikel, enz.) wordt gezien als een "node".
-- **Modules**: Hiermee voeg je extra functies toe, zoals formulieren of SEO.
+- **Content Types**: Verschillende soorten inhoud zoals "Artikel" of "Basispagina".
+
+- **Blocks & Regions**: De layout wordt opgebouwd met blokken die je in vaste zones plaatst.
+- **Nodes**: Elke inhoud wordt gezien als een "node".
+- **Modules**: Hiermee voeg je extra functies toe, zoals formulieren.
 - **Taxonomy**: Voor het ordenen van inhoud met categorieën en tags.
 - **Thema’s**: Bepalen de visuele stijl van je website.
 
