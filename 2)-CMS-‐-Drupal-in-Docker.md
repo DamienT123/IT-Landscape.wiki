@@ -1,3 +1,31 @@
+# Inleiding tot mijn gekozen CMS
+
+Voor dit project heb ik gekozen voor **Drupal** als CMS.  
+In eerste instantie wilde ik eigenlijk met **WordPress** werken, omdat ik dit tijdens mijn stage al gebruikt had en er dus al een beetje vertrouwd mee was.  
+Maar toen ik begon met het opzetten van WordPress via Docker, bleek dit ingewikkeldze te zijn dan ik had verwacht. Ik liep tegen allerlei foutmeldingen aan en de installatie lukte niet.
+
+Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.  
+
+
+## Belangrijkste concepten van Drupal
+
+- **Content Types**: Verschillende soorten inhoud zoals "Artikel" of "Basispagina", elk met hun eigen velden.
+- **Blocks & Regions**: De layout wordt opgebouwd met blokken die je in vaste zones (regions) plaatst.
+- **Nodes**: Elke inhoud (pagina, artikel, enz.) wordt gezien als een "node".
+- **Modules**: Hiermee voeg je extra functies toe, zoals formulieren of SEO.
+- **Taxonomy**: Voor het ordenen van inhoud met categorieën en tags.
+- **Thema’s**: Bepalen de visuele stijl van je website.
+
+source(https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
+
+## Voorbeelden van websites die Drupal gebruiken
+
+- De website van de **VRT** (Vlaamse Radio- en Televisieomroep)
+- De officiële website van de **EU**
+- Universiteiten zoals **Harvard** en **Oxford**
+- Grote NGO’s zoals **UNICEF**
+
+
 ![Screenshot 2025-05-25 210129](https://github.com/user-attachments/assets/251a2ba1-d774-4421-b0de-fdb24b77e31d)
 ![Screenshot 2025-05-25 210214](https://github.com/user-attachments/assets/047f80d5-b855-45db-b7d0-f8b25c6b018a)
 ![Screenshot 2025-05-25 210302](https://github.com/user-attachments/assets/b37a9e0e-5a28-44b8-b0c6-2175f9a8464a)
