@@ -69,28 +69,24 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 
 - Voeg de **gebruikersnaam en passwoord** in van je MongoDB database en klik op **save and connect**.
 
-
-
-
 ![Screenshot 2025-05-26 214921](https://github.com/user-attachments/assets/fcb70dc0-697c-4dc5-b431-d8f1082625ff)
 
 - Je staat nu verbonden met je MongoDB database.
 
-- Rechtermuisklik en klik op **add database** om een database toe te voegen.
-
 ![Screenshot 2025-05-26 214937](https://github.com/user-attachments/assets/d8fcc53d-0b2c-4145-9804-5975e8c8630c)
 
-- Vul de gegevens in en vul je database met dummy data.
+- Rechtermuisklik en klik op **add database** om een database toe te voegen.
 
 ![Screenshot 2025-05-26 215036](https://github.com/user-attachments/assets/346c2e0f-834e-4068-9585-dac781216892)
 
-- Klin op de **play** knop om het JavaScript script te runnen.
+- Vul de gegevens in en vul je database met dummy data.
 
 ![Screenshot 2025-05-26 215211](https://github.com/user-attachments/assets/e1b4801c-02a1-44da-8bc2-904abbc017c0)
 
-**Playground Result** geeft het resultaat terug van de **collection.find()** functie en geeft je dummy data terug. Zo kan je testen of het werkt.
+- Klik op de **play** knop om het JavaScript script te runnen.
 
 ![Screenshot 2025-05-26 215250](https://github.com/user-attachments/assets/b473c07c-21ad-4220-9c93-c1354e316639)
-![Screenshot 2025-05-26 215318](https://github.com/user-attachments/assets/d8a50e95-07c1-4314-acc3-7212cbc99bbd)
+
+**Playground Result** geeft het resultaat terug van de **collection.find()** functie en geeft je dummy data terug. Zo kan je testen of het werkt.
 
 ![Screenshot 2025-05-26 215604](https://github.com/user-attachments/assets/60a20e7f-fed8-4c3a-b675-63ddbaa7560c)
