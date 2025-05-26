@@ -65,15 +65,16 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 
 - Klik op **Open form**
 
-![Screenshot 2025-05-26 214826](https://github.com/user-attachments/assets/88d900b2-7083-43c0-9a58-080d4cab7488)
+![Screenshot 2025-05-26 214826](https://github.com/user-attachments/assets/73e06a24-e5a2-45b4-9d46-aef2dd9356a0)
 
 - Voeg de **gebruikersnaam en passwoord** in van je MongoDB database en klik op **save and connect**.
 
-![Screenshot 2025-05-26 214826](https://github.com/user-attachments/assets/73e06a24-e5a2-45b4-9d46-aef2dd9356a0)
 
-- Je staat nu verbonden met je MongoDB database.
+
 
 ![Screenshot 2025-05-26 214921](https://github.com/user-attachments/assets/fcb70dc0-697c-4dc5-b431-d8f1082625ff)
+
+- Je staat nu verbonden met je MongoDB database.
 
 - Rechtermuisklik en klik op **add database** om een database toe te voegen.
 
