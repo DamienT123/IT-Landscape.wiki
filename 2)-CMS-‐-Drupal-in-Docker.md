@@ -4,7 +4,9 @@ Voor dit project heb ik gekozen voor **Drupal** als CMS.
 In eerste instantie wilde ik eigenlijk met **WordPress** werken, omdat ik dit tijdens mijn stage al gebruikt had en er dus al een beetje vertrouwd mee was.  
 Maar toen ik begon met het opzetten van WordPress via Docker, bleek dit ingewikkeldze te zijn dan ik had verwacht. Ik liep tegen allerlei foutmeldingen aan en de installatie lukte niet.
 
-Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.  
+Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter. 
+
+Ik heb volgende youtube tutorial serie gevolgd om de installatie tot een geslaagd eind te kunnen brengen. https://www.youtube.com/watch?v=VPAD2wgNGj8 
 
 De achterliggende programmeertalen van Drupal zijn:
 
@@ -12,11 +14,9 @@ De achterliggende programmeertalen van Drupal zijn:
 
 - HTML/CSS
 
-- JavaScript:
+- JavaScript
 
-- Twig (template engine):
-
-
+- Twig (template engine)
 
 
 ## Belangrijkste concepten van Drupal
