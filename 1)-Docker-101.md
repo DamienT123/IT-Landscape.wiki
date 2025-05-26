@@ -28,7 +28,7 @@ In **2017** startte Docker het **Moby-project** voor open onderzoek en ontwikkel
 https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitleg/)
 
 
-## **Installatie docker desktop**
+## **Installatie Docker Desktop**
 
 * Ga naar de volgende link om docker Desktop de downloaden: https://www.docker.com/products/docker-desktop/
 
