@@ -53,7 +53,7 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 
 ![Screenshot 2025-05-26 213118](https://github.com/user-attachments/assets/4c7f9d21-65aa-43e5-a8bc-cc9191fe5bf3)
 
-##MongoDB beheren in visual studio code
+## MongoDB beheren in visual studio code
 ![Screenshot 2025-05-26 214716](https://github.com/user-attachments/assets/0700ee25-3b3b-4d8f-bdf4-a2471b5a2c47)
 ![Screenshot 2025-05-26 214756](https://github.com/user-attachments/assets/4db709e2-78a8-4e73-9f45-b7ba47f154a7)
 
