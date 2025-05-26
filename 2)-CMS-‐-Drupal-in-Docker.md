@@ -72,8 +72,7 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
   Start een phpMyAdmin-container om je MySQL-database (`mysqldbdemo`) via een webinterface te beheren. De interface is bereikbaar via poort 8081 op je computer.
 
 ![Screenshot 2025-05-25 211411](https://github.com/user-attachments/assets/6ff5fe7d-8eb0-456e-903f-dfad98b3ec14)
-![Screenshot 2025-05-25 212308](https://github.com/user-attachments/assets/bf4d4ba8-89a9-4a87-bd65-5447fc9ed08f)
-![Screenshot 2025-05-25 212459](https://github.com/user-attachments/assets/1dc4eb37-3fd7-490a-888e-d5ee9883d831)
+
 ![Screenshot 2025-05-25 212724](https://github.com/user-attachments/assets/2e049abd-3833-433a-8a53-9ec90fe99fd7)
 ![Screenshot 2025-05-25 212728](https://github.com/user-attachments/assets/440c5274-4bb8-4f28-84f3-8d130e40d475)
 ![Screenshot 2025-05-25 212748](https://github.com/user-attachments/assets/79983ab4-29f2-4952-ada3-fba09f59842e)
