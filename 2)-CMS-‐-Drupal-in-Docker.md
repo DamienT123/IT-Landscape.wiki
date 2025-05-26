@@ -16,7 +16,7 @@ De achterliggende programmeertalen van Drupal zijn:
 
 - JavaScript
 
-- Twig (template engine)
+- Twig 
 
 
 ## Belangrijkste concepten van Drupal
