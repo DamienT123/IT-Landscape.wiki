@@ -78,9 +78,14 @@ Op je Docker Desktop GUI zie je de 3 nodige images om je Drupal website te kunne
 -Ga naar **localhost:8080** en je zal zien dat je locale drupal website is geconnecteerd.
 ![Screenshot 2025-05-25 212943](https://github.com/user-attachments/assets/8b037c1b-56d5-4609-82a9-5df120c5fefb)
 
+-Ga naar localhost 8081 om de phpmyadmin pagina te bekijken. hier gaan we een database maken. Log in met de ingestelde gebruikersnaam admin en het passwoord drupal
+
 
 ![Screenshot 2025-05-25 214459](https://github.com/user-attachments/assets/2809dfc2-aca5-40a6-8c5c-6bbea47a806d)
-25-05-25 214257](https://github.com/user-attachments/assets/0377a66a-4df8-4b70-a859-6e3a8b0eac70)
+-In de rechterbovenhoek klik je op new om een database aan te maken, vul de gevraade gegeven,s inb en klik op create.
+
+
+
 ![Screenshot 2025-05-25 220506](https://github.com/user-attachments/assets/80dbc845-168d-4ca0-b63f-2e43e161ded1)
 ![Screenshot 2025-05-25 220522](https://github.com/user-attachments/assets/b190e0a8-0da3-4e97-88e1-5db847a1fd34)
 ![Screenshot 2025-05-25 220530](h
