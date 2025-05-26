@@ -90,3 +90,23 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 **Playground Result** geeft het resultaat terug van de **collection.find()** functie en geeft je dummy data terug. Zo kan je testen of het werkt.
 
 ![Screenshot 2025-05-26 215604](https://github.com/user-attachments/assets/60a20e7f-fed8-4c3a-b675-63ddbaa7560c)
+
+
+## Gebruik Docker compose
+
+**Docker Compose** is een hulpmiddel om meerdere Docker-containers te definiëren en beheren via één YAML-configuratiebestand (`docker-compose.yml`).  
+Je beschrijft daarin alle **services**, **netwerken**, **volumes**, **omgevingsvariabelen**
+
+- Maak een **docker-compose.yml** bestand aan die er uit ziet als volgt:
+![Screenshot 2025-05-26 222131](https://github.com/user-attachments/assets/c8dc1d4b-fcbc-4dbe-b102-01f7faab11ba)
+
+- Open een command prompt uit en de folder van dit bestan, en voer het commando **`docker compose -up`** uit.
+
+![Screenshot 2025-05-26 222204](https://github.com/user-attachments/assets/4ba94c1a-aa3c-4497-a082-26fb610888a8)
+
+Je ziet nu een werkende container in de folder van het uitgevoerde commando.
+
+![Screenshot 2025-05-26 222424](https://github.com/user-attachments/assets/c05e45d3-4a55-4c7e-95d4-df4630af501e)
+
+
+
