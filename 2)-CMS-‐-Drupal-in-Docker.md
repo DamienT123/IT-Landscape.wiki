@@ -7,6 +7,7 @@ Maar toen ik begon met het opzetten van WordPress via Docker, bleek dit ingewikk
 Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.  
 
 
+
 ## Belangrijkste concepten van Drupal
 
 - **Content Types**: Verschillende soorten inhoud zoals "Artikel" of "Basispagina", elk met hun eigen velden.
@@ -16,7 +17,7 @@ Daarom besloot ik over te schakelen naar **Drupal**, en dat ging beter.
 - **Taxonomy**: Voor het ordenen van inhoud met categorieën en tags.
 - **Thema’s**: Bepalen de visuele stijl van je website.
 
-source(https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
+source (https://www.drupal.org/docs/7/understanding-drupal/general-concepts)
 
 ## Voorbeelden van websites die Drupal gebruiken
 
