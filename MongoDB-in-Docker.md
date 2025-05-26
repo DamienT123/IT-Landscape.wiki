@@ -30,7 +30,7 @@ _Source: [mongodb.com](https://www.mongodb.com/company/what-is-mongodb)_
 
 ## Installatiegids MongoDB in Docker
 
-- Open een command prompt venster en voer het commando "docker pull mongo" uit. Zo download je de laatste MongoDB container van Docker om snel een MongoDB omgeving te draaien zonder iets te installeren.
+- Open een command prompt venster en voer het commando `docker pull mongo` uit. Zo download je de laatste MongoDB container van Docker om snel een MongoDB omgeving te draaien zonder iets te installeren.
 ![Screenshot 2025-05-26 213042](https://github.com/user-attachments/assets/29e998b2-a663-4942-9f2d-f6f58aa5ce2d)
 
 - Gebruik dit commando om een MongoDB-container te starten:
@@ -40,3 +40,32 @@ _Source: [mongodb.com](https://www.mongodb.com/company/what-is-mongodb)_
 
 ![Screenshot 2025-05-26 212527](https://github.com/user-attachments/assets/62d20fc2-eca8-4078-abbf-b46b479a3927)
 
+- Om gebruik te maken van een volume, breid het commando uit met ` -v ~/mongo-data:/data/db mongo`
+Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de container. Zo worden alle gegevens van MongoDB op jouw computer bewaard en blijven ze bewaard, ook als je de container stopt of verwijderd.
+
+![Screenshot 2025-05-26 213042](https://github.com/user-attachments/assets/0b02c049-5ad6-430f-b5ca-80a6837f737c)
+
+- Je ziet MongoDB image in Docker
+
+![Screenshot 2025-05-26 212751](https://github.com/user-attachments/assets/aea0b965-1846-4a5b-ae14-bb932e722706)
+
+- In Docker onder Volumes zie je ook de aangemaakte volume
+
+![Screenshot 2025-05-26 213118](https://github.com/user-attachments/assets/4c7f9d21-65aa-43e5-a8bc-cc9191fe5bf3)
+
+##MongoDB beheren in visual studio code
+![Screenshot 2025-05-26 214716](https://github.com/user-attachments/assets/0700ee25-3b3b-4d8f-bdf4-a2471b5a2c47)
+![Screenshot 2025-05-26 214756](https://github.com/user-attachments/assets/4db709e2-78a8-4e73-9f45-b7ba47f154a7)
+
+![Screenshot 2025-05-26 214826](https://github.com/user-attachments/assets/88d900b2-7083-43c0-9a58-080d4cab7488)
+![Screenshot 2025-05-26 214826](https://github.com/user-attachments/assets/73e06a24-e5a2-45b4-9d46-aef2dd9356a0)
+
+![Screenshot 2025-05-26 214921](https://github.com/user-attachments/assets/fcb70dc0-697c-4dc5-b431-d8f1082625ff)
+![Screenshot 2025-05-26 214937](https://github.com/user-attachments/assets/d8fcc53d-0b2c-4145-9804-5975e8c8630c)
+![Screenshot 2025-05-26 214937](https://github.com/user-attachments/assets/dba11681-697f-40ea-ba9f-b2cb28fa7f1f)
+![Screenshot 2025-05-26 215036](https://github.com/user-attachments/assets/346c2e0f-834e-4068-9585-dac781216892)
+![Screenshot 2025-05-26 215211](https://github.com/user-attachments/assets/e1b4801c-02a1-44da-8bc2-904abbc017c0)
+![Screenshot 2025-05-26 215250](https://github.com/user-attachments/assets/b473c07c-21ad-4220-9c93-c1354e316639)
+![Screenshot 2025-05-26 215318](https://github.com/user-attachments/assets/d8a50e95-07c1-4314-acc3-7212cbc99bbd)
+
+![Screenshot 2025-05-26 215604](https://github.com/user-attachments/assets/60a20e7f-fed8-4c3a-b675-63ddbaa7560c)
