@@ -45,11 +45,11 @@ Het koppelt de map ~/mongo-data op je computer aan de map /data/db in de contain
 
 ![Screenshot 2025-05-26 213042](https://github.com/user-attachments/assets/0b02c049-5ad6-430f-b5ca-80a6837f737c)
 
-- Je ziet MongoDB image in Docker
+- Je ziet de MongoDB image in Docker Desktop.
 
 ![Screenshot 2025-05-26 212751](https://github.com/user-attachments/assets/aea0b965-1846-4a5b-ae14-bb932e722706)
 
-- In Docker onder Volumes zie je ook de aangemaakte volume
+- In Docker Desktop onder Volumes zie je ook de aangemaakte volume.
 
 ![Screenshot 2025-05-26 213118](https://github.com/user-attachments/assets/4c7f9d21-65aa-43e5-a8bc-cc9191fe5bf3)
 
