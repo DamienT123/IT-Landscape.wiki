@@ -80,14 +80,28 @@ Mapt poort 80 van de host naar poort 80 in de container.
 **`docker/getting-started`**
 Dit is de naam van de Docker-image die als voorbeeld wordt gebruikt om de container te starten in de Docker 101 tutorial.
 
-In docker Desktop zie je nu een rennende container
+In docker Desktop zie je nu een draaiende container
 
 
 ![Screenshot 2025-05-27 144216](https://github.com/user-attachments/assets/e664c2da-a04d-4966-b105-d9ef3964633b)
 
 ## Docker Image Maken
 
+Een Dockerfile is een tekstbestand waarin je stap voor stap beschrijft hoe een Docker image moet worden gebouwd, waarin staat:
+
+- welke basis je gebruikt (bv. Node.js),
+
+- welke bestanden je nodig hebt,
+
+- welke commando’s uitgevoerd moeten worden,
+
+- en wat er moet gebeuren wanneer de container start.
+
+- Docker leest die Dockerfile en maakt daarmee een Docker image.
+
+
 Om een Docker Image te maken van je project, maak je een Dockerfile aan in de directory van je project.
+
 
 ![Screenshot 2025-05-27 145603](https://github.com/user-attachments/assets/477201be-4e2d-4a28-8c00-f5ebcb8d0a22)
 
@@ -95,8 +109,6 @@ Open dan een terminal in deze directory en voer het volgende commando uit om zel
 
 
 ![Screenshot 2025-05-27 150009](https://github.com/user-attachments/assets/5c867e23-3ecc-40e9-8199-2617bb7e032d)
-
-
 
 
 **`docker build`**
@@ -110,7 +122,26 @@ Dit geeft je image een naam, in dit geval getting-started.
 **`.`**
 Dit puntje wil zeggen: gebruik de Dockerfile in de huidige map om de image te bouwen.
 
+## Je app runnen met Docker
+
+We hebben nu een image, tijd om ze te laten draaien!
+
+Gebruik dit commando:
+
+**`docker run -dp 3000:3000 getting-started`**
 
 
+- Ga naar **`http://localhost:3000/`** en bekijk jouw draaiende applicatie.
+
+![Screenshot 2025-05-27 153147](https://github.com/user-attachments/assets/23623ebe-cb21-41f3-94e7-186772067015)
+
+
+## Container stoppen en verwijderen in Docker
+
+Als je een Docker-container niet meer nodig hebt, is het een goed idee om die netjes te stoppen en vervolgens te verwijderen. Hieronder leggen we stap voor stap uit hoe je dat doet.
+
+Om te weten welke containers momenteel draaien, gebruik je het volgende commando: **`docker ps`**
+
+Eens je het ID hebt, kun je de container stoppen met: **´docker stop <container-id>´**
 
 
