@@ -100,11 +100,16 @@ Een Dockerfile is een tekstbestand waarin je stap voor stap beschrijft hoe een D
 - Docker leest die Dockerfile en maakt daarmee een Docker image.
 
 
-FROM node:18-alpine | We gebruiken een Node.js versie als basis.
-WORKDIR /app | Stelt de werkdirectory in de container in op /app.
-COPY . . | Kopieert alles uit je lokale map naar de /app map in de container.
-RUN yarn install --production | Installeert alleen de productiedependencies met Yarn.
-CMD ["node", "src/index.js"] | Dit is het startcommando wanneer de container draait.
+**`FROM node:18-alpine`**  We gebruiken een Node.js versie als basis.
+
+**`WORKDIR /app`** Stelt de werkdirectory in de container in op /app.
+
+**`COPY . .`** Kopieert alles uit je lokale map naar de /app map in de container.
+
+**`RUN yarn install --production `** Installeert alleen de productiedependencies met Yarn.
+
+**`CMD ["node", "src/index.js"]`**  Dit is het startcommando wanneer de container draait.
+
 
 
 
