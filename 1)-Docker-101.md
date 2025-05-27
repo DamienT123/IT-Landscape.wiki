@@ -57,3 +57,60 @@ https://www.ct.nl/achtergrond/wat-is-docker-en-waarom-zou-je-het-gebruiken-uitle
 ![Screenshot 2025-04-08 122158](https://github.com/user-attachments/assets/a4d6db99-52ed-495e-9517-5e7111a94a14)
 
 Gefeliciteerd, je hebt succesvol Docker Desktop geïnstalleerd.
+
+## Basiscommando's
+
+Nu we Docker desktop geïnstalleerd hebben kunnen de terminal gebbruiken om a.d.v. commando's een docker container te maken en deze te beheren.
+
+- ## Docker Container Starten
+
+Met het volgende commando start je een Docker-container:
+
+**`docker run -d -p 80:80 docker/getting-started`**
+
+![Screenshot 2025-05-26 222204](https://github.com/user-attachments/assets/bf7a3232-eb4f-4359-a4a8-b645dc7d3ca6)
+
+
+**`-d`**
+Start de container in detached mode, wat betekent dat hij op de achtergrond draait.
+
+**`-p 80:80`**
+Mapt poort 80 van de host naar poort 80 in de container.
+
+**`docker/getting-started`**
+Dit is de naam van de Docker-image die als voorbeeld wordt gebruikt om de container te starten in de Docker 101 tutorial.
+
+In docker Desktop zie je nu een rennende container
+
+
+![Screenshot 2025-05-27 144216](https://github.com/user-attachments/assets/e664c2da-a04d-4966-b105-d9ef3964633b)
+
+## Docker Image Maken
+
+Om een Docker Image te maken van je project, maak je een Dockerfile aan in de directory van je project.
+
+![Screenshot 2025-05-27 145603](https://github.com/user-attachments/assets/477201be-4e2d-4a28-8c00-f5ebcb8d0a22)
+
+Open dan een terminal in deze directory en voer het volgende commando uit om zelf je Docker Image te maken:
+
+
+![Screenshot 2025-05-27 150009](https://github.com/user-attachments/assets/5c867e23-3ecc-40e9-8199-2617bb7e032d)
+
+
+
+
+**`docker build`**
+
+Zegt tegen Docker dat hij een image moet bouwen 
+
+**`-t getting-started`**
+
+Dit geeft je image een naam, in dit geval getting-started.
+
+**`.`**
+Dit puntje wil zeggen: gebruik de Dockerfile in de huidige map om de image te bouwen.
+
+
+
+
+
