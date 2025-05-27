@@ -158,7 +158,7 @@ Om te weten welke containers momenteel draaien, gebruik je het volgende commando
 
 Eens je het ID hebt, kun je de container stoppen met: **`docker stop <container-id>``**
 
-##Docker compose
+## Docker compose
 
 **Docker Compose** is een hulpmiddel om meerdere Docker-containers te definiëren en beheren via één YAML-configuratiebestand (`docker-compose.yml`).  
 Je beschrijft daarin alle **services**, **netwerken**, **volumes**, **omgevingsvariabelen**
