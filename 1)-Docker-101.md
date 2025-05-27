@@ -142,6 +142,6 @@ Als je een Docker-container niet meer nodig hebt, is het een goed idee om die ne
 
 Om te weten welke containers momenteel draaien, gebruik je het volgende commando: **`docker ps`**
 
-Eens je het ID hebt, kun je de container stoppen met: **´docker stop <container-id>´**
+Eens je het ID hebt, kun je de container stoppen met: **`docker stop <container-id>``**
 
 
