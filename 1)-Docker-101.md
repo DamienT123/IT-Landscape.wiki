@@ -166,7 +166,7 @@ Je beschrijft daarin alle **services**, **netwerken**, **volumes**, **omgevingsv
 - Maak een **docker-compose.yml** bestand aan die er uit ziet als volgt:
 ![Screenshot 2025-05-26 222131](https://github.com/user-attachments/assets/c8dc1d4b-fcbc-4dbe-b102-01f7faab11ba)
 
-- Open een command prompt uit en de folder van dit bestan, en voer het commando **`docker compose -up`** uit.
+- Open een command prompt uit en de folder van dit bestand en voer het commando **`docker compose -up`** uit.
 
 ![Screenshot 2025-05-26 222204](https://github.com/user-attachments/assets/4ba94c1a-aa3c-4497-a082-26fb610888a8)
 
