@@ -17,3 +17,5 @@ CI/CD helpt om fouten in de code sneller te vinden en te vermijden, en om update
 
 Door automatisatie bespaar je veel tijd die anders naar manuele taken zou gaan. Minder fouten, minder wachttijden, en updates die veel sneller online staan. Daardoor kun je ook vlotter inspelen op feedback van gebruikers, wat dan weer leidt tot meer tevreden klanten.
 
+source: https://www.redhat.com/en/topics/devops/what-is-ci-cd
+
