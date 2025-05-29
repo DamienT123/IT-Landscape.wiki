@@ -35,11 +35,11 @@ Ik ga hiervoor het voorbeeldproject gebruiken van Docker. Gelieve te refereren n
 
 ![Screenshot 2025-05-28 190307](https://github.com/user-attachments/assets/27ed7fac-50dd-43c3-8e95-21119de73ec8)
 
-- Ik gebruik **Visual Studio Code¨** als editor naar keuze.
+- Ik gebruik **Visual Studio Code** als editor naar keuze.
 
 ![Screenshot 2025-05-28 190324](https://github.com/user-attachments/assets/65d18f00-4b4d-481f-874d-3db276a1101f)
 
--Maak in de root van je project  een folder aan genaamd **.github/workflows** .
+- Maak in de root van je project  een folder aan genaamd **.github/workflows** .
 
 ![Screenshot 2025-05-28 190841](https://github.com/user-attachments/assets/ee8cdd12-85a9-4a27-ad1d-9dc58c7d33ff)
 
@@ -63,7 +63,7 @@ Deze code:
 
 ![Screenshot 2025-05-28 191041](https://github.com/user-attachments/assets/9b28e2ae-ed55-4b87-8754-1f06af07aaad)
 
-- Voer nu het commando **`git push`** uit en ga terug naar Github. Bij **Actions** zi je nu je CI/CD pipeline.
+- Voer nu het commando **`git push`** uit en ga terug naar Github. Bij **Actions** zie je nu je CI/CD pipeline.
 
  
 
