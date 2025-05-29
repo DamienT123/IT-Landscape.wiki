@@ -63,6 +63,19 @@ Deze code:
 
 ![Screenshot 2025-05-28 191041](https://github.com/user-attachments/assets/9b28e2ae-ed55-4b87-8754-1f06af07aaad)
 
-- Voer nu het commando **`git push`** uit en ga terug naar Github. 
+- Voer nu het commando **`git push`** uit en ga terug naar Github. Bij **Actions** zi je nu je CI/CD pipeline.
+
+ 
+
+![Screenshot 2025-05-29 120639](https://github.com/user-attachments/assets/6972b682-b255-44e3-94b1-35be2e447c0b)
 
 
+Wat gebeurt er nu?
+
+Bij elke push naar de main branch, gaat GitHub Actions:
+
+- je code clonen.
+
+- een Docker image bouwen.
+
+- het image publiceren naar GitHub Container Registry.
