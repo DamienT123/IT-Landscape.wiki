@@ -19,3 +19,50 @@ Door automatisatie bespaar je veel tijd die anders naar manuele taken zou gaan. 
 
 source: https://www.redhat.com/en/topics/devops/what-is-ci-cd
 
+# Installatiegids CI/CD pipeline in github actions met Docker.
+Ik ga hiervoor het voorbeeldproject gebruiken van Docker. Gelieve te refereren naar hoofdstuk "1) Docker 101" om dit image te installeren.
+
+- In je repository op **Github** upload je de projectfolder.
+
+![Screenshot 2025-05-28 190125](https://github.com/user-attachments/assets/2e9e054d-73a5-44d4-b5aa-6f226bdd5952)
+
+
+- Sleep de folder in het onderstaande vak om de bestanden over te dragen.
+
+![Screenshot 2025-05-28 190134](https://github.com/user-attachments/assets/dc0fa0cb-7100-4166-bdd8-cf9b2cbc2c0d)
+
+- Eenmaal het project op je **Github repo** staat kan je de link hiervan copiëren en in je editor naar keuze de **git** clonen.
+
+![Screenshot 2025-05-28 190307](https://github.com/user-attachments/assets/27ed7fac-50dd-43c3-8e95-21119de73ec8)
+
+- Ik gebruik **Visual Studio Code¨** als editor naar keuze.
+
+![Screenshot 2025-05-28 190324](https://github.com/user-attachments/assets/65d18f00-4b4d-481f-874d-3db276a1101f)
+
+-Maak in de root van je project  een folder aan genaamd **.github/workflows** .
+
+![Screenshot 2025-05-28 190841](https://github.com/user-attachments/assets/ee8cdd12-85a9-4a27-ad1d-9dc58c7d33ff)
+
+- In deze aangemaakt folder maak je het bestand **docker-publish.yml** aan.
+
+Deze code:
+
+- Start automatisch als jij iets verandert in de main branch
+
+- Haalt je code op
+
+- Logt in op GitHub Container Registry
+
+- Bouwt een Docker image op basis van jouw Dockerfile
+
+- Uploadt dat image naar GitHub Packages zodat jij (of je team) het kan gebruiken
+
+![Screenshot 2025-05-28 190923](https://github.com/user-attachments/assets/5b612ec4-2841-49b4-bcb2-3a4fc9627433)
+
+- Gebruik het volgende commando om de wijzigingen aan git toe te voegen: **`git add .github/worksflows/docker-publish.yml`**
+
+![Screenshot 2025-05-28 191041](https://github.com/user-attachments/assets/9b28e2ae-ed55-4b87-8754-1f06af07aaad)
+
+- Voer nu het commando **`git push`** uit en ga terug naar Github. 
+
+
