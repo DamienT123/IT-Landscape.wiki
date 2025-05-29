@@ -66,8 +66,9 @@ Deze code:
 - Voer nu het commando **`git push`** uit en ga terug naar Github. Bij **Actions** zie je nu je CI/CD pipeline.
 
  
+![Screenshot 2025-05-29 123313](https://github.com/user-attachments/assets/05f1fac0-3ee0-4262-a06c-30f02b31dbe4)
 
-![Screenshot 2025-05-29 120639](https://github.com/user-attachments/assets/6972b682-b255-44e3-94b1-35be2e447c0b)
+
 
 
 Wat gebeurt er nu?
@@ -79,3 +80,9 @@ Bij elke push naar de main branch, gaat GitHub Actions:
 - een Docker image bouwen.
 
 - het image publiceren naar GitHub Container Registry.
+
+Als dit succesvol is gelukt, zie je een package verschijnen.
+
+![Screenshot 2025-05-29 123328](https://github.com/user-attachments/assets/7bf66095-0ff9-484c-b1fd-8e294b5c372d)
+
+
