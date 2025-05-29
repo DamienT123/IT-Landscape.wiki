@@ -55,9 +55,9 @@ Deze code:
 
 - Bouwt een Docker image op basis van jouw Dockerfile
 
-- Uploadt dat image naar GitHub Packages zodat jij (of je team) het kan gebruiken
+- Uploadt die image naar GitHub Packages zodat jij (of je team) het kan gebruiken
 
-![Screenshot 2025-05-28 190923](https://github.com/user-attachments/assets/5b612ec4-2841-49b4-bcb2-3a4fc9627433)
+![Screenshot 2025-05-29 123121](https://github.com/user-attachments/assets/751ef3d0-9a5d-4639-87b0-6518573d8360)
 
 - Gebruik het volgende commando om de wijzigingen aan git toe te voegen: **`git add .github/worksflows/docker-publish.yml`**
 
