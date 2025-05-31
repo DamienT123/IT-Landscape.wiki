@@ -81,7 +81,7 @@ Bij elke push naar de main branch, gaat GitHub Actions:
 
 - het image publiceren naar GitHub Container Registry.
 
-Als dit succesvol is gelukt, zie je een package verschijnen.
+Als dit is gelukt, zie je een package verschijnen.
 
 ![Screenshot 2025-05-29 123328](https://github.com/user-attachments/assets/7bf66095-0ff9-484c-b1fd-8e294b5c372d)
 
