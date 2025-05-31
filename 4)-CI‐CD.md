@@ -89,6 +89,6 @@ Beste Meneer Thumas, bedankt om mijn wiki zo aandachtig te lezen en voor uw less
 
 Groeten!
 
-Damien
+Damien 🌟
 
 
