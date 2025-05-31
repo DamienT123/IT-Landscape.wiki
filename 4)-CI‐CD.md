@@ -87,7 +87,7 @@ Als dit is gelukt, zie je een package verschijnen.
 
 Beste Meneer Thumas, bedankt om mijn wiki zo aandachtig te lezen en voor uw lessen, ik vond het mega interessant!
 
-Groeten!
+Groeten
 
 Damien 🌟
 
