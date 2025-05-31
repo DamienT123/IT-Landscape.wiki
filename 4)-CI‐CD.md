@@ -85,4 +85,10 @@ Als dit is gelukt, zie je een package verschijnen.
 
 ![Screenshot 2025-05-29 123328](https://github.com/user-attachments/assets/7bf66095-0ff9-484c-b1fd-8e294b5c372d)
 
+Beste Meneer Thumas, bedankt om mijn wiki zo aandachtig te lezen en voor uw lessen, ik vond het mega interessant!
+
+Groeten!
+
+Damien
+
 
